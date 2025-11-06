@@ -1,0 +1,322 @@
+
+.admin-dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #1e293b;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2563eb;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 600;
+  color: #bfdbfe;
+  transition: color 0.3s ease;
+}
+
+.nav-links li.active,
+.nav-links li:hover {
+  color: #e0e7ff;
+}
+
+/* Main content */
+.content {
+  padding: 2rem 4rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Section */
+.header-section h2 {
+  margin: 0 0 0.25rem 0;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.header-section p {
+  margin: 0 0 1.5rem 0;
+  color: #475569;
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 1.5rem 1.75rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.1);
+  text-align: center;
+}
+
+.stat-card p {
+  margin: 0;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.stat-card h3 {
+  margin: 0.4rem 0 0.8rem 0;
+  font-size: 2rem;
+  color: #2563eb;
+}
+
+.stat-change {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.stat-change.positive {
+  color: #22c55e;
+}
+
+/* Grid two layout */
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.feedback-item {
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #334155;
+}
+
+.primary-btn,
+.secondary-btn,
+.back-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.primary-btn:hover {
+  background-color: #1e40af;
+}
+
+.secondary-btn {
+  background-color: #e0e7ff;
+  color: #2563eb;
+  margin-right: 0.75rem;
+  transition: background-color 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background-color: #c7d2fe;
+}
+
+.back-btn {
+  background-color: transparent;
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+  color: #2563eb;
+}
+
+/* Analytics section */
+.analytics-section .grid-two {
+  margin-bottom: 1.5rem;
+}
+
+.chart-card {
+  /* Cards containing charts */
+}
+
+/* Full width card */
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Forms table */
+.forms-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.forms-section th,
+.forms-section td {
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.forms-section th {
+  background-color: #f1f5f9;
+  font-weight: 700;
+}
+
+.forms-section tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid-two {
+    grid-template-columns: 1fr;
+  }
+  .content {
+    padding: 1rem 2rem;
+  }
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .nav-links {
+    gap: 0.75rem;
+  }
+}
+/* 🌈 Modern Feedback Form Styles with Gradient Background */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: linear-gradient(135deg, rgba(106, 90, 205, 0.95), rgba(147, 112, 219, 0.9));
+  backdrop-filter: blur(10px);
+  color: white;
+  padding: 2rem 2.5rem;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: 3rem auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Inputs & Textarea */
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #333;
+  transition: box-shadow 0.2s ease, transform 0.1s ease;
+}
+
+.form input:focus,
+.form textarea:focus {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.6);
+  transform: scale(1.02);
+}
+
+.form textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+/* Primary Button */
+.primary-btn {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: linear-gradient(135deg, #ff5e62, #ff9966);
+  transform: translateY(-2px);
+}
+
+/* Back Button */
+.back-btn {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .form {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+
+  .primary-btn,
+  .back-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
